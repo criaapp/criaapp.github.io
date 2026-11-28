@@ -1,322 +1,377 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Criação de aplicativos para todo o Brasil | CriaApp</title>
+    <title>CriaApp · Criação de aplicativos para todo o Brasil</title>
+    <meta name="description" content="Apps sob medida para comércio, clínica, agro e empresa. Preço fechado por escrito, Android e iPhone, 90 dias de garantia." />
+    <meta name="theme-color" content="#0a0f24" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="hero.css" />
   </head>
   <body>
-    <div class="page" id="top">
-      <header class="nav glass" data-auto></header>
-      <main class="main">
-        <section class="hero">
-          <img class="hero__img" src="criaapp-hero.webp" width="1376" height="768" fetchpriority="high" decoding="async" alt="Smartphone e notebook com código sobre uma mesa de madeira" />
-          <div class="hero__copy">
-            <p class="hero__eyebrow">Criação de aplicativos · todo o Brasil</p>
-            <h1>Aplicativos para negócios de todo o Brasil.</h1>
-            <p class="hero__sub">Faço o app do seu comércio, clínica, fazenda ou empresa, do jeito que você trabalha. Atendimento 100% on-line por WhatsApp e videochamada, você fala direto com quem programa e o app fica no seu nome.</p>
-          </div>
-          <aside class="callout" aria-label="Próximo passo">
-            <p class="callout__head">Próximo passo</p>
-            <p class="callout__lead"><strong>Conversa de 30 minutos por videochamada, sem custo.</strong> Conte como você trabalha.</p>
-            <div class="links">
-              <a class="btn" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20de%20app" target="_blank" rel="noopener">Conversar no WhatsApp</a>
-              <a class="btn" href="#portfolio">Ver apps</a>
-            </div>
-          </aside>
-        </section>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9m-3 3 3 3m-6 0 2 2"/></g></symbol>
+      <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></g></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></g></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l5 5L9 20H4v-5z"/><path d="M3 22h18"/></g></symbol>
+      <symbol id="i-percent" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></g></symbol>
+      <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8M14.7 6.3 9 1 4 6l5.3 5.7M3 21l6-6"/></symbol>
+      <symbol id="i-flip" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15m0 5v-5h5"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7z"/></symbol>
+    </svg>
+    <div class="bgfx" aria-hidden="true"></div>
 
-        <section class="section" id="para-quem" data-nav="Para quem">
-          <div class="head">
-            <p class="head__eyebrow">Para quem eu faço apps</p>
-            <h2>Apps feitos para o jeito de cada negócio.</h2>
-          </div>
-          <div class="cards">
-            <div>
-              <h3>Mercados</h3>
-              <p>Ofertas da semana e clube de fidelidade no celular do cliente.</p>
-            </div>
-            <div>
-              <h3>Agro e revendas</h3>
-              <p>Catálogo e pedidos para o produtor, e app de campo que funciona sem sinal.</p>
-            </div>
-            <div>
-              <h3>Transportadoras</h3>
-              <p>Checklist do caminhão e foto do comprovante de entrega.</p>
-            </div>
-            <div>
-              <h3>Imobiliárias</h3>
-              <p>Catálogo de imóveis com fotos, filtros e contato direto.</p>
-            </div>
-            <div>
-              <h3>Clínicas e consultórios</h3>
-              <p>Agendamento, lembretes e histórico do paciente.</p>
-            </div>
-            <div>
-              <h3>Igrejas, escolas e associações</h3>
-              <p>Avisos, agenda de eventos e carteirinha digital.</p>
-            </div>
-          </div>
-        </section>
+    <header class="nav" id="nav">
+      <div class="wrap">
+        <a class="logo" href="#top" aria-label="CriaApp, início"><i>C</i>CriaApp</a>
+        <nav aria-label="Seções">
+          <a href="#negocios">Negócios</a>
+          <a href="#portfolio">Portfólio</a>
+          <a href="#pacotes">Pacotes</a>
+          <a href="#como">Como funciona</a>
+          <a href="#faq">Dúvidas</a>
+        </nav>
+        <a class="btn btn--lime" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20de%20app" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+      </div>
+    </header>
 
-        <section class="section" id="garantias" data-nav="Garantias">
-          <div class="head">
-            <p class="head__eyebrow">Minhas garantias</p>
-            <h2>O que você tem por escrito, em todo projeto.</h2>
+    <main id="top">
+      <!-- 1 HERO -->
+      <section class="hero">
+        <div class="orb" style="width:420px;height:420px;background:#3b1d8f;top:-80px;right:-120px;opacity:.7"></div>
+        <div class="orb" style="width:260px;height:260px;background:#c6ff3d;bottom:0;left:-120px;opacity:.12"></div>
+        <div class="wrap">
+          <div>
+            <span class="chip chip--lime rv"><svg><use href="#i-spark"/></svg>Criação de apps · todo o Brasil</span>
+            <h1 class="rv">Seu negócio no <span class="hl">celular do cliente.</span></h1>
+            <p class="sub rv">Apps sob medida para comércio, clínica, agro e empresa. Você fala direto com quem programa, e o app fica no seu nome.</p>
+            <div class="btns rv">
+              <a class="btn btn--lime" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20de%20app" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar no WhatsApp</a>
+              <a class="btn" href="#portfolio">Ver apps<svg><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="chips rv">
+              <span class="chip"><svg><use href="#i-doc"/></svg>Preço fechado por escrito</span>
+              <span class="chip"><svg><use href="#i-phone"/></svg>Android e iPhone</span>
+              <span class="chip"><svg><use href="#i-shield"/></svg>90 dias de garantia</span>
+            </div>
           </div>
-          <ul class="checklist">
-            <li><span class="checklist__item">O app é seu: código, contas e dados no seu nome</span></li>
-            <li><span class="checklist__item">Preço fechado por escrito antes de começar</span></li>
-            <li><span class="checklist__item">Você testa o app durante o desenvolvimento</span></li>
-            <li><span class="checklist__item">90 dias de garantia contra erros</span></li>
-            <li><span class="checklist__item">Contrato com assinatura digital, de qualquer lugar do Brasil</span></li>
-            <li><span class="checklist__item">Sem comissão por venda</span></li>
-            <li><span class="checklist__item">Manutenção mensal opcional</span></li>
-          </ul>
-        </section>
+          <div class="stage" aria-label="Exemplos de telas de apps: mercado, clínica e entrega" role="img">
+            <div class="pw" data-depth="-14"><div class="phone"><div class="scr">
+              <p class="s-k">Mercado</p>
+              <p class="s-t">Ofertas da semana</p>
+              <div class="s-row"><span class="s-ic">🍚</span><span class="grow">Arroz 5kg</span><span>R$ 24,90</span></div>
+              <div class="s-row"><span class="s-ic">☕</span><span class="grow">Café 500g</span><span>R$ 17,90</span></div>
+              <div class="s-row"><span class="s-ic">🥛</span><span class="grow">Leite 1L</span><span>R$ 4,99</span></div>
+              <span class="s-chip">Clube fidelidade: 320 pontos</span>
+            </div></div></div>
+            <div class="pw" data-depth="22"><div class="phone"><div class="scr">
+              <p class="s-k">Clínica</p>
+              <p class="s-t">Agendar consulta</p>
+              <div class="s-card"><p class="s-k">Qui, 12</p><p><b>Dra. Marina</b> · Clínico geral</p></div>
+              <p class="s-k">Horários</p>
+              <div class="s-grid"><span>08:30</span><span>10:00</span><span class="on">14:30</span></div>
+              <div class="s-btn">Confirmar</div>
+            </div></div></div>
+            <div class="pw" data-depth="-8"><div class="phone"><div class="scr">
+              <p class="s-k">Entrega</p>
+              <p class="s-t">Entrega #1042</p>
+              <svg viewBox="0 0 140 70" style="width:100%;border-radius:10px;background:#ede8ff" aria-hidden="true"><path d="M12 58 C40 58 36 18 70 30 S110 12 128 14" fill="none" stroke="#3b1d8f" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/><circle cx="12" cy="58" r="5" fill="#3b1d8f"/><circle cx="128" cy="14" r="6" fill="#8b5cf6" stroke="#fff" stroke-width="2"/><circle cx="70" cy="30" r="4" fill="#c6ff3d" stroke="#0a0f24" stroke-width="1.5"/></svg>
+              <div class="s-bar"><i></i></div>
+              <div class="s-steps"><span class="on">Coletado</span><span class="on">Em rota</span><span>Entregue</span></div>
+              <div class="s-btn s-btn--lime">📷 Foto do comprovante</div>
+            </div></div></div>
+          </div>
+        </div>
+      </section>
 
-        <section class="section" id="pacotes" data-nav="Pacotes">
-          <div class="head">
-            <p class="head__eyebrow">Pacotes</p>
-            <h2>Quatro pontos de partida, do catálogo ao sob medida.</h2>
-            <p class="head__sub">Preço de lançamento: 30% de desconto para os 5 primeiros clientes.</p>
-          </div>
-          <div class="cards">
-            <div>
-              <h3>Vitrine</h3>
-              <p class="was">de <s>R$ 2.500</s></p>
-              <p class="quote">a partir de R$ 1.750</p>
-              <p><span class="pill pill--promo">−30% lançamento</span></p>
-              <p><span class="pill">2 a 3 semanas</span></p>
-              <ul>
-                <li>App de apresentação, catálogo ou cardápio</li>
-                <li>Contato pelo WhatsApp</li>
-                <li>Abre por link e QR Code</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Essencial</h3>
-              <p class="was">de <s>R$ 6.000</s></p>
-              <p class="quote">a partir de R$ 4.200</p>
-              <p><span class="pill pill--promo">−30% lançamento</span></p>
-              <p><span class="pill">4 a 6 semanas</span></p>
-              <ul>
-                <li>Login de clientes e cadastro</li>
-                <li>Agendamento ou pedidos</li>
-                <li>Painel simples para você gerenciar</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Profissional</h3>
-              <p class="was">de <s>R$ 12.000</s></p>
-              <p class="quote">a partir de R$ 8.400</p>
-              <p><span class="pill pill--promo">−30% lançamento</span></p>
-              <p><span class="pill">6 a 10 semanas</span></p>
-              <ul>
-                <li>Pagamentos (Pix/cartão)</li>
-                <li>Notificações</li>
-                <li>Painel completo</li>
-                <li>Android e iPhone</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Sob medida</h3>
-              <p class="was">de <s>R$ 25.000</s></p>
-              <p class="quote">a partir de R$ 17.500</p>
-              <p><span class="pill pill--promo">−30% lançamento</span></p>
-              <ul>
-                <li>Integrações com sistemas</li>
-                <li>Regras próprias do seu negócio</li>
-              </ul>
-            </div>
-          </div>
-          <p class="fineprint">O valor final sai por escrito depois de uma conversa de 30 minutos, sem custo. Pagamento em etapas: entrada e o restante conforme as entregas aprovadas. Pix ou cartão.</p>
-          <p class="fineprint">Desconto de lançamento válido para os 5 primeiros contratos. Manutenção mensal a partir de R$ 250 (sem desconto).</p>
-        </section>
+      <!-- 2 COUNTERS -->
+      <section style="padding-top:20px;padding-bottom:40px">
+        <div class="wrap stats">
+          <div class="stat glass rv"><b><em data-count="2">2</em></b><span>apps no ar</span></div>
+          <div class="stat glass rv"><b><em data-count="5">5</em></b><span>vagas com 30% off</span></div>
+          <div class="stat glass rv"><b><em data-count="30">30</em> min</b><span>de conversa grátis</span></div>
+          <div class="stat glass rv"><b><em data-count="100">100</em>%</b><span>on-line</span></div>
+        </div>
+      </section>
 
-        <section class="section" id="por-que" data-nav="Por que app">
-          <div class="head">
-            <p class="head__eyebrow">Por que ter um app próprio</p>
-            <h2>As dúvidas mais comuns, respondidas curto.</h2>
+      <!-- 3 TABS -->
+      <section id="negocios">
+        <div class="wrap">
+          <div class="head rv"><span class="eyebrow">Para cada tipo de negócio</span><h2>Escolha seu negócio.</h2><p class="sub">Veja como ficaria o app do seu ramo.</p></div>
+          <div class="tabs rv" role="tablist" aria-label="Tipos de negócio">
+            <button class="tab" role="tab" aria-selected="true" aria-controls="biz-panel" data-tab="0">🛒 Mercados</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="biz-panel" data-tab="1">🌱 Agro</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="biz-panel" data-tab="2">🚚 Transportadoras</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="biz-panel" data-tab="3">🏠 Imobiliárias</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="biz-panel" data-tab="4">🩺 Clínicas</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="biz-panel" data-tab="5">⛪ Igrejas e escolas</button>
           </div>
-          <div class="cards">
-            <div>
-              <h3>“Já tenho Instagram e WhatsApp.”</h3>
-              <p>Continue com eles. O app entra quando o cliente volta: pedir de novo, agendar, ver ofertas.</p>
-            </div>
-            <div>
-              <h3>“Ninguém vai baixar.”</h3>
-              <p>Ele abre por link e QR Code; quem gostar instala com um toque.</p>
-            </div>
-            <div>
-              <h3>“Já vendo no iFood.”</h3>
-              <p>No plano básico do iFood vão 12% de comissão + 3,2% por pedido pago online. Use o iFood para atrair cliente novo e seu app para quem já é cliente.</p>
-            </div>
-            <div>
-              <h3>“Existe sistema pronto.”</h3>
-              <p>Às vezes existe, e eu te digo quando for o caso.</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="section" id="portfolio" data-nav="Portfólio">
-          <div class="head">
-            <p class="head__eyebrow">Portfólio</p>
-            <h2>Apps reais, funcionando e nas mãos de usuários.</h2>
-          </div>
-          <div class="cards">
-            <div>
-              <h3>Afim</h3>
-              <p><span class="chip chip--solid">Lançado em 10/10/2026</span></p>
-              <p class="quote">Só o interesse mútuo cria um match.</p>
-              <p>App de conexões reais em Guaíra-SP.</p>
-              <ul>
-                <li>Login com Google ou e-mail</li>
-                <li>Uso exclusivo para maiores de 18 anos</li>
-              </ul>
-              <p><strong>O que isso mostra:</strong> login, perfis e conexões em tempo real: a mesma base de um app de associação, igreja ou clube.</p>
-              <div class="links">
-                <a class="btn" href="https://afim.expo.app/" target="_blank" rel="noopener">Abrir o app</a>
-                <a class="btn" href="https://www.instagram.com/afim_guairasp/" target="_blank" rel="noopener">Instagram</a>
+          <div class="biz rv" id="biz-panel" role="tabpanel">
+            <div class="phone" id="biz-phone">
+              <div class="scr" data-s="0">
+                <p class="s-k">Supermercado Bom Preço</p><p class="s-t">Ofertas da semana</p>
+                <div class="s-chips"><span class="on">Todas</span><span>Hortifrúti</span><span>Bebidas</span></div>
+                <div class="s-row"><span class="s-ic">🍅</span><span class="grow">Tomate kg</span><span>R$ 6,49</span></div>
+                <div class="s-row"><span class="s-ic">🧴</span><span class="grow">Detergente 500ml</span><span>R$ 2,29</span></div>
+                <div class="s-row"><span class="s-ic">🍞</span><span class="grow">Pão de forma</span><span>R$ 8,90</span></div>
+                <div class="s-card"><p class="s-k">Clube de fidelidade</p><p><b>320 pontos</b> · faltam 80 para R$ 10 off</p><div class="s-bar" style="margin-top:6px"><i style="width:80%"></i></div></div>
+              </div>
+              <div class="scr" data-s="1" hidden>
+                <p class="s-k">Agro Forte</p><p class="s-t">Catálogo do produtor</p>
+                <div class="s-row"><span class="s-ic">🌽</span><span class="grow">Semente de milho<small>saco 20kg</small></span><span>R$ 689,00</span></div>
+                <div class="s-row"><span class="s-ic">🧪</span><span class="grow">Adubo NPK<small>saco 50kg</small></span><span>R$ 214,00</span></div>
+                <div class="s-card"><p class="s-k">Caderno de campo</p><p><b>Talhão 3</b> · aplicação registrada</p><p style="color:#3b1d8f;font-weight:600;margin-top:4px">● Salvo sem sinal, envia depois</p></div>
+                <div class="s-btn">Fazer pedido</div>
+              </div>
+              <div class="scr" data-s="2" hidden>
+                <p class="s-k">Frota · Placa ABC-1D23</p><p class="s-t">Checklist do caminhão</p>
+                <div class="s-row"><span class="grow">Pneus</span><span>✓</span></div>
+                <div class="s-row"><span class="grow">Freios</span><span>✓</span></div>
+                <div class="s-row"><span class="grow">Óleo e água</span><span>✓</span></div>
+                <div class="s-row"><span class="grow">Lonas e amarração</span><span style="color:#6b7090">—</span></div>
+                <div class="s-btn s-btn--lime">📷 Foto do comprovante</div>
+              </div>
+              <div class="scr" data-s="3" hidden>
+                <p class="s-k">Imobiliária Central</p><p class="s-t">Imóveis</p>
+                <div class="s-chips"><span class="on">Casa</span><span>2+ quartos</span><span>Até R$ 400 mil</span></div>
+                <div class="s-card"><div class="s-img"></div><p style="margin-top:6px"><b>Casa 3 quartos</b> · Centro</p><p style="color:#3b1d8f;font-weight:700">R$ 385.000</p></div>
+                <div class="s-card"><div class="s-img" style="height:34px;background:linear-gradient(135deg,#d9f99d,#8b5cf6)"></div><p style="margin-top:6px"><b>Apto 2 quartos</b> · Jardim</p></div>
+                <div class="s-btn">Falar com o corretor</div>
+              </div>
+              <div class="scr" data-s="4" hidden>
+                <p class="s-k">Clínica Vida</p><p class="s-t">Minha agenda</p>
+                <div class="s-card"><p class="s-k">Próxima consulta</p><p><b>Ter, 18 · 14:30</b></p><p>Dra. Marina · Retorno</p></div>
+                <div class="s-row"><span class="s-ic">🔔</span><span class="grow">Lembrete enviado<small>1 dia antes</small></span><span></span></div>
+                <p class="s-k">Histórico</p>
+                <div class="s-row"><span class="grow">Consulta · 02/08</span><span>Ver</span></div>
+                <div class="s-row"><span class="grow">Exames · 15/07</span><span>Ver</span></div>
+              </div>
+              <div class="scr" data-s="5" hidden>
+                <p class="s-k">Escola Esperança</p><p class="s-t">Avisos</p>
+                <div class="s-row"><span class="s-ic">📢</span><span class="grow">Reunião de pais<small>sexta, 19h</small></span><span></span></div>
+                <div class="s-row"><span class="s-ic">📅</span><span class="grow">Festa junina<small>sáb, 14h · agenda</small></span><span></span></div>
+                <div class="s-card" style="background:#3b1d8f linear-gradient(135deg,#3b1d8f,#6d3fd8);color:#fff"><p class="s-k" style="color:#c6ff3d">Carteirinha digital</p><p><b>Ana Souza</b></p><p>Matrícula 2026-0412</p></div>
               </div>
             </div>
-            <div>
-              <h3>Busca Vaga</h3>
-              <p><span class="chip">Versão 1.1</span> <span class="pill">Android</span></p>
-              <p>App de busca de empregos que reúne vagas de vários sites numa fila única.</p>
-              <ul>
-                <li>Filtros por cargo, cidade, modalidade e tipo de contrato</li>
-                <li>Importa currículo em PDF com sugestões por IA (Gemini)</li>
-                <li>Monta currículo em PDF</li>
-                <li>Preenche cadastros automaticamente dentro dos sites</li>
-                <li>Atualização automática</li>
-              </ul>
-              <p><strong>O que isso mostra:</strong> busca, filtros e inteligência artificial: a mesma base de um catálogo de imóveis ou produtos.</p>
+            <div class="panel glass" id="biz-text">
+              <div data-p="0"><h3>Mercados</h3><ul><li><svg><use href="#i-check"/></svg>Ofertas da semana no celular do cliente</li><li><svg><use href="#i-check"/></svg>Clube de fidelidade com pontos</li></ul></div>
+              <div data-p="1" hidden><h3>Agro</h3><ul><li><svg><use href="#i-check"/></svg>Catálogo e pedidos para o produtor</li><li><svg><use href="#i-check"/></svg>App de campo que funciona sem sinal</li></ul></div>
+              <div data-p="2" hidden><h3>Transportadoras</h3><ul><li><svg><use href="#i-check"/></svg>Checklist do caminhão</li><li><svg><use href="#i-check"/></svg>Foto do comprovante de entrega</li></ul></div>
+              <div data-p="3" hidden><h3>Imobiliárias</h3><ul><li><svg><use href="#i-check"/></svg>Imóveis com fotos</li><li><svg><use href="#i-check"/></svg>Filtros de busca</li><li><svg><use href="#i-check"/></svg>Contato direto com o corretor</li></ul></div>
+              <div data-p="4" hidden><h3>Clínicas</h3><ul><li><svg><use href="#i-check"/></svg>Agendamento on-line</li><li><svg><use href="#i-check"/></svg>Lembretes automáticos</li><li><svg><use href="#i-check"/></svg>Histórico do paciente</li></ul></div>
+              <div data-p="5" hidden><h3>Igrejas e escolas</h3><ul><li><svg><use href="#i-check"/></svg>Avisos para todos</li><li><svg><use href="#i-check"/></svg>Agenda de eventos</li><li><svg><use href="#i-check"/></svg>Carteirinha digital</li></ul></div>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="section" id="processo" data-nav="Como funciona">
-          <div class="head">
-            <p class="head__eyebrow">Como funciona</p>
-            <h2>Da conversa ao app publicado, em cinco passos.</h2>
+      <!-- 4 PORTFOLIO -->
+      <section id="portfolio">
+        <div class="orb" style="width:380px;height:380px;background:#8b5cf6;top:20%;left:-160px;opacity:.25"></div>
+        <div class="wrap">
+          <div class="head rv"><span class="eyebrow">Portfólio</span><h2>Apps que já estão no ar.</h2></div>
+          <div class="works">
+            <article class="work glass rv">
+              <div class="phone"><div class="scr scr--dark">
+                <p class="s-k">Afim · Guaíra-SP</p>
+                <div class="s-prof"><p style="position:relative;font-weight:800;font-size:14px">Júlia, 24</p><p style="position:relative;opacity:.85">Música · Trilhas · Café</p></div>
+                <div class="s-acts"><span>✕</span><span>♥</span></div>
+                <p style="text-align:center;font-size:12px;opacity:.9">Só o interesse mútuo cria um match.</p>
+              </div></div>
+              <div>
+                <span class="chip chip--lime">Lançado em 10/10/2026</span>
+                <h3 style="font-size:32px;margin-top:14px">Afim</h3>
+                <ul>
+                  <li>App de conexões reais em Guaíra-SP</li>
+                  <li>Login com Google ou e-mail</li>
+                  <li>Só para maiores de 18 anos</li>
+                </ul>
+                <p class="shows"><b>Mostra:</b> login, perfis e conexões em tempo real</p>
+                <div class="btns">
+                  <a class="btn btn--lime" href="https://afim.expo.app/" target="_blank" rel="noopener">Abrir o app<svg><use href="#i-arrow"/></svg></a>
+                  <a class="btn" href="https://www.instagram.com/afim_guairasp/" target="_blank" rel="noopener">Instagram</a>
+                </div>
+              </div>
+            </article>
+            <article class="work glass rv">
+              <div class="phone"><div class="scr">
+                <p class="s-k">Busca Vaga</p><p class="s-t">Vagas para você</p>
+                <div class="s-chips"><span class="on">Vendas</span><span>Guaíra-SP</span><span>Remoto</span><span>CLT</span></div>
+                <div class="s-row"><span class="s-ic">💼</span><span class="grow"><b>Vendedor interno</b><small>Guaíra-SP · Presencial</small></span><span></span></div>
+                <div class="s-row"><span class="s-ic">🎧</span><span class="grow"><b>SDR</b><small>Remoto</small></span><span></span></div>
+                <div class="s-card"><p class="s-k">✨ IA (Gemini)</p><p>3 sugestões para o seu currículo</p></div>
+                <div class="s-btn">Gerar currículo PDF</div>
+              </div></div>
+              <div>
+                <span class="chip chip--lime">v1.1 · Android</span>
+                <h3 style="font-size:32px;margin-top:14px">Busca Vaga</h3>
+                <ul>
+                  <li>Reúne vagas de vários sites numa fila única</li>
+                  <li>Filtros por cargo, cidade, modalidade e contrato</li>
+                  <li>Importa currículo PDF com sugestões por IA (Gemini)</li>
+                  <li>Monta currículo em PDF</li>
+                  <li>Preenche cadastros automaticamente</li>
+                </ul>
+                <p class="shows"><b>Mostra:</b> busca, filtros e IA</p>
+              </div>
+            </article>
           </div>
-          <div class="steps">
-            <article class="step">
-              <div class="step__intro"><p class="step__num">01</p><p class="step__eyebrow">Grátis</p></div>
-              <div><h3>Conversa de 30 minutos</h3></div>
-            </article>
-            <article class="step">
-              <div class="step__intro"><p class="step__num">02</p><p class="step__eyebrow">Até 2 dias úteis</p></div>
-              <div><h3>Proposta por escrito</h3></div>
-            </article>
-            <article class="step">
-              <div class="step__intro"><p class="step__num">03</p><p class="step__eyebrow">Aprovação</p></div>
-              <div><h3>Protótipo das telas para você aprovar</h3></div>
-            </article>
-            <article class="step">
-              <div class="step__intro"><p class="step__num">04</p><p class="step__eyebrow">Desenvolvimento</p></div>
-              <div><h3>Versões de teste no seu celular</h3></div>
-            </article>
-            <article class="step">
-              <div class="step__intro"><p class="step__num">05</p><p class="step__eyebrow">Lançamento</p></div>
-              <div><h3>Publicação nas lojas e 90 dias de garantia</h3></div>
-            </article>
-          </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="section" id="sobre" data-nav="Sobre">
-          <div class="head">
-            <p class="head__eyebrow">Sobre o Roger</p>
-            <h2>Você fala direto com quem programa.</h2>
+      <!-- 5 GARANTIAS -->
+      <section id="garantias">
+        <div class="wrap">
+          <div class="head rv"><span class="eyebrow">Garantias</span><h2>Sem surpresa, sem amarra.</h2></div>
+          <div class="tiles">
+            <div class="tile glass rv"><span class="ico"><svg><use href="#i-key"/></svg></span><p>O app é seu<small>Código, contas e dados no seu nome</small></p></div>
+            <div class="tile glass rv"><span class="ico"><svg><use href="#i-doc"/></svg></span><p>Preço fechado por escrito</p></div>
+            <div class="tile glass rv"><span class="ico"><svg><use href="#i-phone"/></svg></span><p>Você testa durante o desenvolvimento</p></div>
+            <div class="tile glass rv"><span class="ico"><svg><use href="#i-shield"/></svg></span><p>90 dias de garantia contra erros</p></div>
+            <div class="tile glass rv"><span class="ico"><svg><use href="#i-pen"/></svg></span><p>Contrato com assinatura digital</p></div>
+            <div class="tile glass rv"><span class="ico"><svg><use href="#i-percent"/></svg></span><p>Sem comissão por venda</p></div>
+            <div class="tile glass rv"><span class="ico"><svg><use href="#i-wrench"/></svg></span><p>Manutenção mensal opcional</p></div>
           </div>
-          <div class="prose">
-            <p>Sou Roger Correia, desenvolvedor de aplicativos com base em Guaíra-SP. Atendo clientes de todo o Brasil on-line: você fala direto com quem programa, sem intermediário, e acompanha cada etapa.</p>
-          </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="section" id="faq" data-nav="Dúvidas">
-          <div class="head">
-            <p class="head__eyebrow">Perguntas frequentes</p>
-            <h2>Preço, prazo, lojas e pagamento.</h2>
+      <!-- 6 PACOTES -->
+      <section id="pacotes">
+        <div class="orb" style="width:420px;height:420px;background:#3b1d8f;top:10%;right:-160px;opacity:.6"></div>
+        <div class="wrap">
+          <div class="head rv"><span class="eyebrow">Pacotes</span><h2>Escolha o tamanho do seu app.</h2></div>
+          <div class="banner rv"><svg><use href="#i-spark"/></svg>Lançamento: 30% off para os 5 primeiros clientes</div>
+          <div class="prices">
+            <article class="price glass rv">
+              <h3>Vitrine</h3>
+              <p class="amt"><s>R$ 2.500</s> a partir de<b>R$ 1.750</b></p>
+              <span class="chip" style="align-self:flex-start">2 a 3 semanas</span>
+              <ul><li><svg><use href="#i-check"/></svg>Catálogo ou cardápio</li><li><svg><use href="#i-check"/></svg>Contato pelo WhatsApp</li><li><svg><use href="#i-check"/></svg>Link e QR Code</li></ul>
+              <a class="btn" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20app%20Vitrine" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero a Vitrine</a>
+            </article>
+            <article class="price glass pop rv">
+              <span class="chip chip--lime">Mais pedido</span>
+              <h3>Essencial</h3>
+              <p class="amt"><s>R$ 6.000</s> a partir de<b>R$ 4.200</b></p>
+              <span class="chip" style="align-self:flex-start">4 a 6 semanas</span>
+              <ul><li><svg><use href="#i-check"/></svg>Login e cadastro</li><li><svg><use href="#i-check"/></svg>Agendamento ou pedidos</li><li><svg><use href="#i-check"/></svg>Painel simples</li></ul>
+              <a class="btn btn--lime" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20app%20com%20agendamento%20ou%20pedidos" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero o Essencial</a>
+            </article>
+            <article class="price glass rv">
+              <h3>Profissional</h3>
+              <p class="amt"><s>R$ 12.000</s> a partir de<b>R$ 8.400</b></p>
+              <span class="chip" style="align-self:flex-start">6 a 10 semanas</span>
+              <ul><li><svg><use href="#i-check"/></svg>Pix e cartão</li><li><svg><use href="#i-check"/></svg>Notificações</li><li><svg><use href="#i-check"/></svg>Painel completo</li><li><svg><use href="#i-check"/></svg>Android e iPhone</li></ul>
+              <a class="btn" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20de%20app" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero o Profissional</a>
+            </article>
+            <article class="price glass rv">
+              <h3>Sob medida</h3>
+              <p class="amt"><s>R$ 25.000</s> a partir de<b>R$ 17.500</b></p>
+              <ul><li><svg><use href="#i-check"/></svg>Integrações</li><li><svg><use href="#i-check"/></svg>Regras do seu negócio</li></ul>
+              <a class="btn" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20sob%20medida" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Pedir orçamento</a>
+            </article>
           </div>
-          <div class="cards">
-            <div>
-              <h3>Quanto custa?</h3>
-              <p>Pacotes a partir de R$ 2.500, com 30% de desconto de lançamento para os 5 primeiros clientes (a partir de R$ 1.750). O valor é fechado após a conversa.</p>
-            </div>
-            <div>
-              <h3>Quanto tempo leva?</h3>
-              <p>De 2 a 10 semanas, conforme o pacote.</p>
-            </div>
-            <div>
-              <h3>Tem mensalidade?</h3>
-              <p>Não é obrigatória. Manutenção opcional a partir de R$ 250/mês; o servidor costuma ser grátis no começo.</p>
-            </div>
-            <div>
-              <h3>De quem é o app?</h3>
-              <p>Seu: código e contas no seu nome após o pagamento.</p>
-            </div>
-            <div>
-              <h3>Funciona em Android e iPhone?</h3>
-              <p>Sim. Publicar na App Store exige a conta Apple Developer (US$ 99/ano).</p>
-            </div>
-            <div>
-              <h3>E a Play Store?</h3>
-              <p>Conta Google Play de US$ 25 (uma vez). Contas pessoais novas exigem um teste com 12 pessoas por 14 dias antes de publicar, e eu organizo isso com você.</p>
-            </div>
-            <div>
-              <h3>E app Android fora da Play Store (APK)?</h3>
-              <p>O Google agora exige desenvolvedor verificado: no Brasil já vale desde 30/09/2026 para a Play Store e lojas de fabricantes, e em 2027 passa a valer para todo app, inclusive APK por link. Faço a verificação com você na hora de publicar (conta de US$ 25 no Android Developer Console; empresa precisa do D-U-N-S, que é grátis).</p>
-            </div>
-            <div>
-              <h3>Atende minha cidade?</h3>
-              <p>Sim. Atendo todo o Brasil on-line: reuniões por videochamada, contrato com assinatura digital e versões de teste direto no seu celular.</p>
-            </div>
-            <div>
-              <h3>Como pago?</h3>
-              <p>Em etapas, por Pix ou cartão.</p>
-            </div>
-          </div>
-        </section>
+          <p class="note rv">Valor final por escrito após conversa de 30 min, sem custo. Pagamento em etapas, Pix ou cartão. Manutenção a partir de R$ 250/mês (sem desconto).</p>
+        </div>
+      </section>
 
-        <section class="section" id="oferta">
-          <aside class="callout" aria-label="Oferta de lançamento">
-            <p class="callout__head">Oferta de lançamento</p>
-            <p class="callout__lead"><strong>30% de desconto para os 5 primeiros clientes</strong> em qualquer pacote. Só pedimos um depoimento no final.</p>
-            <a class="btn" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20de%20app" target="_blank" rel="noopener">Quero participar</a>
-          </aside>
-        </section>
+      <!-- 7 FLIP -->
+      <section id="duvidas-comuns">
+        <div class="wrap">
+          <div class="head rv"><span class="eyebrow">"Mas..."</span><h2>Toque e veja a resposta.</h2></div>
+          <div class="flips">
+            <button class="flip rv" type="button" aria-pressed="false"><span class="flip-in"><span class="face glass"><strong>"Já tenho Instagram e WhatsApp."</strong><small><svg><use href="#i-flip"/></svg>Toque para virar</small></span><span class="face glass back"><strong>Continue com eles. O app entra quando o cliente volta: pedir de novo, agendar, ver ofertas.</strong></span></span></button>
+            <button class="flip rv" type="button" aria-pressed="false"><span class="flip-in"><span class="face glass"><strong>"Ninguém vai baixar."</strong><small><svg><use href="#i-flip"/></svg>Toque para virar</small></span><span class="face glass back"><strong>Abre por link e QR Code; quem gostar instala com um toque.</strong></span></span></button>
+            <button class="flip rv" type="button" aria-pressed="false"><span class="flip-in"><span class="face glass"><strong>"Já vendo no iFood."</strong><small><svg><use href="#i-flip"/></svg>Toque para virar</small></span><span class="face glass back"><strong>No plano básico vão 12% de comissão + 3,2% por pedido pago online. Use o iFood para atrair e seu app para quem já é cliente.</strong></span></span></button>
+            <button class="flip rv" type="button" aria-pressed="false"><span class="flip-in"><span class="face glass"><strong>"Existe sistema pronto."</strong><small><svg><use href="#i-flip"/></svg>Toque para virar</small></span><span class="face glass back"><strong>Às vezes existe, e eu te digo quando for o caso.</strong></span></span></button>
+          </div>
+        </div>
+      </section>
 
-        <section class="section" id="contato" data-nav="Contato">
-          <div class="head">
-            <p class="head__eyebrow">Contato</p>
-            <h2>Escolha sua mensagem e fale comigo no WhatsApp.</h2>
-            <p class="head__sub">Roger Correia · base em Guaíra-SP, atendimento em todo o Brasil</p>
+      <!-- 8 TIMELINE -->
+      <section id="como">
+        <div class="wrap">
+          <div class="head rv"><span class="eyebrow">Como funciona</span><h2>Da conversa à loja em 5 passos.</h2></div>
+          <div class="tl" id="tl"><span class="fill" aria-hidden="true"></span><ol>
+            <li class="glass rv" data-n="01"><h3>Conversa de 30 min</h3><span>Grátis</span></li>
+            <li class="glass rv" data-n="02"><h3>Proposta por escrito</h3><span>Em até 2 dias úteis</span></li>
+            <li class="glass rv" data-n="03"><h3>Protótipo das telas</h3><span>Você vê o app antes de programar</span></li>
+            <li class="glass rv" data-n="04"><h3>Versões de teste no seu celular</h3><span>Você acompanha cada etapa</span></li>
+            <li class="glass rv" data-n="05"><h3>Publicação nas lojas</h3><span>+ 90 dias de garantia</span></li>
+          </ol></div>
+        </div>
+      </section>
+
+      <!-- 9 SOBRE -->
+      <section id="sobre" style="padding-top:40px">
+        <div class="wrap">
+          <div class="about glass rv">
+            <div class="avatar" aria-hidden="true">RC</div>
+            <p>Roger Correia, desenvolvedor de apps com base em Guaíra-SP. Atendo todo o Brasil on-line, sem intermediário.</p>
           </div>
-          <div class="links">
-            <a class="btn" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20app%20Vitrine" target="_blank" rel="noopener">Quero um app Vitrine</a>
-            <a class="btn" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20app%20com%20agendamento%20ou%20pedidos" target="_blank" rel="noopener">Quero app com agendamento ou pedidos</a>
-            <a class="btn" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20sob%20medida" target="_blank" rel="noopener">Quero orçamento sob medida</a>
+        </div>
+      </section>
+
+      <!-- 10 FAQ -->
+      <section id="faq">
+        <div class="wrap">
+          <div class="head rv"><span class="eyebrow">Perguntas frequentes</span><h2>Dúvidas, respondidas.</h2></div>
+          <div class="faq">
+            <details class="glass rv"><summary>Quanto custa?</summary><div class="ans"><p>A partir de R$ 2.500. Os 5 primeiros clientes têm 30% off (a partir de R$ 1.750). O valor é fechado após a conversa.</p></div></details>
+            <details class="glass rv"><summary>Quanto tempo leva?</summary><div class="ans"><p>De 2 a 10 semanas, conforme o pacote.</p></div></details>
+            <details class="glass rv"><summary>Tem mensalidade?</summary><div class="ans"><p>Não obrigatória. Manutenção opcional a partir de R$ 250/mês. O servidor costuma ser grátis no começo.</p></div></details>
+            <details class="glass rv"><summary>De quem é o app?</summary><div class="ans"><p>Seu: código e contas no seu nome após o pagamento.</p></div></details>
+            <details class="glass rv"><summary>Android e iPhone?</summary><div class="ans"><p>Sim. A App Store exige conta Apple Developer (US$ 99/ano).</p></div></details>
+            <details class="glass rv"><summary>E a Play Store?</summary><div class="ans"><p>Conta Google Play de US$ 25, paga uma vez. Contas pessoais novas exigem teste com 12 pessoas por 14 dias, e eu organizo isso com você.</p></div></details>
+            <details class="glass rv"><summary>E APK fora da Play Store?</summary><div class="ans"><p>O Google exige desenvolvedor verificado: no Brasil já vale desde 30/09/2026 para a Play Store e lojas de fabricantes, e em 2027 passa a valer para todo app, inclusive APK por link. Faço a verificação com você (conta de US$ 25 no Android Developer Console; empresa precisa do D-U-N-S, que é grátis).</p></div></details>
+            <details class="glass rv"><summary>Atende minha cidade?</summary><div class="ans"><p>Sim, todo o Brasil on-line: videochamada, assinatura digital e testes no seu celular.</p></div></details>
+            <details class="glass rv"><summary>Como pago?</summary><div class="ans"><p>Em etapas, Pix ou cartão.</p></div></details>
           </div>
-          <div class="prose">
-            <p>Prefere e-mail? <a class="link" href="mailto:rogercorreia17@gmail.com">rogercorreia17@gmail.com</a> · WhatsApp <a class="link" href="https://wa.me/5517992466410" target="_blank" rel="noopener">(17) 99246-6410</a></p>
+        </div>
+      </section>
+
+      <!-- 11 FINAL -->
+      <section style="padding-top:20px">
+        <div class="wrap">
+          <div class="final rv">
+            <span class="chip chip--lime" style="margin-bottom:18px"><svg><use href="#i-spark"/></svg>Só 5 vagas</span>
+            <h2>30% de desconto para os 5 primeiros clientes</h2>
+            <p class="sub">em qualquer pacote, em troca de um depoimento.</p>
+            <div class="btns"><a class="btn btn--lime" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20de%20app" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero participar</a></div>
+            <div class="chips">
+              <a class="chip" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20app%20Vitrine" target="_blank" rel="noopener">App Vitrine →</a>
+              <a class="chip" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20app%20com%20agendamento%20ou%20pedidos" target="_blank" rel="noopener">Agendamento ou pedidos →</a>
+              <a class="chip" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20sob%20medida" target="_blank" rel="noopener">Sob medida →</a>
+            </div>
           </div>
-        </section>
-      </main>
-      <footer class="foot">
-        <p>CriaApp · Roger Correia, desenvolvedor de apps mobile com base em Guaíra-SP, atendendo todo o Brasil.</p>
-        <nav aria-label="Voltar às seções" data-auto></nav>
-      </footer>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap">
+        <p><b style="color:var(--tx)">CriaApp</b> · Roger Correia · base em Guaíra-SP, atendimento em todo o Brasil</p>
+        <nav aria-label="Contato">
+          <a href="https://wa.me/5517992466410" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>(17) 99246-6410</a>
+          <a href="mailto:rogercorreia17@gmail.com"><svg><use href="#i-mail"/></svg>rogercorreia17@gmail.com</a>
+        </nav>
+      </div>
+    </footer>
+
+    <div class="wbar" id="wbar">
+      <span><b>Orçamento grátis</b>30 min de conversa</span>
+      <a class="btn btn--lime" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20de%20app" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar no WhatsApp</a>
     </div>
+
     <script src="app.js"></script>
   </body>
 </html>
