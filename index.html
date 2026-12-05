@@ -34,10 +34,10 @@
       <div class="wrap">
         <a class="logo" href="#top" aria-label="CriaApp, início"><i>C</i>CriaApp</a>
         <nav aria-label="Seções">
-          <a href="#negocios">Negócios</a>
+          <a href="#monte">Monte seu app</a>
+          <a href="#jornada">Como funciona</a>
           <a href="#portfolio">Portfólio</a>
           <a href="#pacotes">Pacotes</a>
-          <a href="#como">Como funciona</a>
           <a href="#faq">Dúvidas</a>
         </nav>
         <a class="btn btn--lime" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20de%20app" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
@@ -53,10 +53,11 @@
           <div>
             <span class="chip chip--lime rv"><svg><use href="#i-spark"/></svg>Criação de apps · todo o Brasil</span>
             <h1 class="rv">Seu negócio no <span class="hl">celular do cliente.</span></h1>
-            <p class="sub rv">Apps sob medida para comércio, clínica, agro e empresa. Você fala direto com quem programa, e o app fica no seu nome.</p>
+            <p class="sub rv">Comércio, clínica, agro e empresa. Direto com quem programa. App no seu nome.</p>
             <div class="btns rv">
               <a class="btn btn--lime" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20de%20app" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar no WhatsApp</a>
-              <a class="btn" href="#portfolio">Ver apps<svg><use href="#i-arrow"/></svg></a>
+              <a class="btn" href="#monte">Monte seu app<svg><use href="#i-arrow"/></svg></a>
+              <a class="btn" href="#portfolio">Ver apps</a>
             </div>
             <div class="chips rv">
               <span class="chip"><svg><use href="#i-doc"/></svg>Preço fechado por escrito</span>
@@ -93,6 +94,82 @@
         </div>
       </section>
 
+      <!-- A MONTE SEU APP -->
+      <section id="monte" class="mk-sec">
+        <div class="orb" style="width:380px;height:380px;background:#8b5cf6;top:10%;left:30%;opacity:.22"></div>
+        <div class="wrap">
+          <div class="head rv"><span class="eyebrow">Monte seu app</span><h2>Arraste. Veja. Peça.</h2><p class="sub">Leve os blocos para o celular.</p></div>
+          <div class="mk" id="mk">
+            <div class="mk-tray" id="mk-tray" role="group" aria-label="Blocos de recursos: toque ou arraste para o celular">
+              <button class="blk" type="button" data-f="catalogo" style="--c:#a78bfa"><span class="blk-i">🛍️</span><span class="blk-l">Catálogo<small>Vitrine</small></span></button>
+              <button class="blk" type="button" data-f="carrinho" style="--c:#fb923c"><span class="blk-i">🛒</span><span class="blk-l">Carrinho<small>Pedidos</small></span></button>
+              <button class="blk" type="button" data-f="agenda" style="--c:#22d3ee"><span class="blk-i">📅</span><span class="blk-l">Agenda<small>Horários</small></span></button>
+              <button class="blk" type="button" data-f="pix" style="--c:#34d399"><span class="blk-i">💳</span><span class="blk-l">Pix / Cartão<small>Pagamento</small></span></button>
+              <button class="blk" type="button" data-f="login" style="--c:#818cf8"><span class="blk-i">🔐</span><span class="blk-l">Login<small>Cadastro</small></span></button>
+              <button class="blk" type="button" data-f="mapa" style="--c:#f87171"><span class="blk-i">🗺️</span><span class="blk-l">Mapa<small>Entrega</small></span></button>
+              <button class="blk" type="button" data-f="avisos" style="--c:#fbbf24"><span class="blk-i">🔔</span><span class="blk-l">Avisos<small>Notificações</small></span></button>
+              <button class="blk" type="button" data-f="fidelidade" style="--c:#f472b6"><span class="blk-i">⭐</span><span class="blk-l">Fidelidade<small>Pontos</small></span></button>
+              <button class="blk" type="button" data-f="chat" style="--c:#4ade80"><span class="blk-i">💬</span><span class="blk-l">Chat<small>WhatsApp</small></span></button>
+              <button class="blk" type="button" data-f="painel" style="--c:#c6ff3d"><span class="blk-i">📊</span><span class="blk-l">Painel<small>do dono</small></span></button>
+            </div>
+            <div class="mk-mid">
+              <div class="phone mk-phone" id="mk-phone">
+                <div class="scr mk-scr">
+                  <div class="mk-bar"><i>C</i><b>Meu app</b><span id="mk-n">0 blocos</span></div>
+                  <div class="mk-toast" id="mk-toast" aria-hidden="true"><span>🔔</span><span><b>Meu app</b>Pedido #1042 saiu para entrega</span></div>
+                  <div class="mk-zone" id="mk-zone" aria-live="polite">
+                    <div class="mk-empty"><span class="mk-plus">+</span>Arraste aqui<small>ou toque num bloco</small></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mk-meter glass">
+              <p class="mk-k">Pacote sugerido</p>
+              <p class="mk-pkg" id="mk-pkg" aria-live="polite">Escolha blocos</p>
+              <div class="mk-lvl" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <div class="mk-lvl-l" aria-hidden="true"><span>Vitrine</span><span>Essencial</span><span>Profissional</span><span>Sob medida</span></div>
+              <div class="mk-nums">
+                <div><small>Lançamento</small><b id="mk-price">—</b></div>
+                <div><small>Prazo</small><b id="mk-time">—</b></div>
+              </div>
+              <ul class="mk-list" id="mk-list" aria-label="Blocos escolhidos"></ul>
+              <a class="btn btn--lime" id="mk-wa" href="https://wa.me/5517992466410?text=Ol%C3%A1%20Roger%2C%20quero%20um%20or%C3%A7amento%20de%20app" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero esse app no WhatsApp</a>
+              <button class="btn" type="button" id="mk-reset"><svg><use href="#i-flip"/></svg>Começar de novo</button>
+              <p class="mk-cap">Valor estimado; o preço final sai por escrito após 30 min de conversa.</p>
+            </div>
+            <div class="mk-hint" id="mk-hint" aria-hidden="true"><span class="mk-hint-b">🛍️</span><span class="mk-hint-h">👆</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- B JORNADA -->
+      <section id="jornada" class="jr">
+        <div class="wrap">
+          <div class="head rv"><span class="eyebrow">Como funciona</span><h2>Da ideia ao seu cliente.</h2><p class="sub">Role e acompanhe.</p></div>
+        </div>
+        <div class="jr-track" id="jr-track">
+          <div class="jr-sticky">
+            <ol class="jr-prog" id="jr-prog" aria-hidden="true"></ol>
+            <div class="jr-stage" id="jr-stage">
+              <svg class="jr-path" id="jr-svg" aria-hidden="true"><path class="jr-base" id="jr-base"/><path class="jr-lit" id="jr-lit"/></svg>
+              <div class="jr-obj" id="jr-obj" aria-hidden="true"></div>
+              <div class="jr-cap" id="jr-cap" aria-live="polite"><span class="jr-n">01</span><b>Sua ideia</b><small>Conversa de 30 min grátis</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="wrap">
+          <ol class="jr-steps" id="jr-steps">
+            <li><div class="jr-art a1"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="glow" cx="60" cy="50" r="30" fill="#c6ff3d" opacity=".18"/><path d="M14 18h92a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10H48l-20 18V82H14A10 10 0 0 1 4 72V28a10 10 0 0 1 10-10z" fill="#1d2550" stroke="#8b5cf6" stroke-width="3"/><g stroke="#c6ff3d" stroke-width="3" stroke-linecap="round" class="rays"><path d="M60 22v-0"/><path d="M38 32l4 4"/><path d="M82 32l-4 4"/><path d="M32 52h5"/><path d="M88 52h-5"/></g><circle cx="60" cy="48" r="14" fill="#c6ff3d"/><path d="M54 48l4 5 2-8 2 8 4-5" fill="none" stroke="#0a0f24" stroke-width="1.8" stroke-linejoin="round"/><rect x="53" y="62" width="14" height="9" rx="2.5" fill="#a3a8c3"/><text x="96" y="100" font-size="15" font-weight="800" fill="#c6ff3d" font-family="Inter,sans-serif">30'</text></svg></div><b>Sua ideia</b><small>Conversa de 30 min grátis</small></li>
+            <li><div class="jr-art a2"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="24" y="8" width="70" height="98" rx="7" fill="#f4f5fb"/><g fill="none" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" class="scrib"><path d="M34 26c8-4 14 4 22 0s12-4 18 0"/><path d="M34 40c6-3 12 3 18 0s10-3 14 0 8 2 12 0"/><path d="M34 54c8-3 12 3 20 0"/></g><text x="34" y="82" font-size="16" font-weight="800" fill="#3b1d8f" font-family="Inter,sans-serif">R$</text><circle class="ok" cx="78" cy="84" r="10" fill="#c6ff3d"/><path class="ok" d="m73 84 4 4 6-7" fill="none" stroke="#0a0f24" stroke-width="2.4" stroke-linecap="round"/><g class="pen"><rect x="92" y="36" width="9" height="52" rx="3" fill="#8b5cf6" transform="rotate(28 96 62)"/><path d="M86 86l-3 10 8-6z" fill="#c6ff3d"/></g></svg></div><b>Proposta por escrito</b><small>Em até 2 dias úteis</small></li>
+            <li><div class="jr-art a3"><svg viewBox="0 0 120 120" aria-hidden="true"><g class="sc s1"><rect x="6" y="28" width="34" height="62" rx="6" fill="#1d2550" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 3"/><rect x="12" y="38" width="22" height="12" rx="3" fill="#a78bfa" opacity=".6"/><path d="M12 58h22M12 66h16" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round"/></g><g class="sc s3"><rect x="80" y="28" width="34" height="62" rx="6" fill="#1d2550" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 3"/><circle cx="97" cy="46" r="7" fill="#a78bfa" opacity=".6"/><path d="M86 62h22M86 70h22M86 78h14" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round"/></g><g class="sc s2"><rect x="38" y="14" width="44" height="86" rx="8" fill="#f4f5fb" stroke="#c6ff3d" stroke-width="3"/><rect x="45" y="26" width="30" height="20" rx="4" fill="#c4b5fd"/><path d="M45 54h30M45 62h22M45 70h26" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round"/><rect x="45" y="80" width="30" height="10" rx="4" fill="#3b1d8f"/></g></svg></div><b>Protótipo para aprovar</b><small>Você vê antes de programar</small></li>
+            <li><div class="jr-art a4"><svg viewBox="0 0 120 120" aria-hidden="true"><g class="g1"><circle cx="46" cy="62" r="24" fill="none" stroke="#8b5cf6" stroke-width="11" stroke-dasharray="7 5.6"/><circle cx="46" cy="62" r="18" fill="#3b1d8f"/><circle cx="46" cy="62" r="6" fill="#0a0f24"/></g><g class="g2"><circle cx="86" cy="36" r="14" fill="none" stroke="#c6ff3d" stroke-width="8" stroke-dasharray="5 4.2"/><circle cx="86" cy="36" r="10" fill="#4d6b12"/><circle cx="86" cy="36" r="3.5" fill="#0a0f24"/></g><text x="66" y="104" font-size="22" font-weight="800" fill="#c6ff3d" font-family="ui-monospace,monospace">&lt;/&gt;</text></svg></div><b>Desenvolvimento</b><small>Você acompanha cada etapa</small></li>
+            <li><div class="jr-art a5"><svg viewBox="0 0 120 120" aria-hidden="true"><g class="vib" stroke="#c6ff3d" stroke-width="3" fill="none" stroke-linecap="round"><path d="M28 34c-5 6-5 14 0 20"/><path d="M20 28c-8 10-8 22 0 32"/><path d="M92 34c5 6 5 14 0 20"/><path d="M100 28c8 10 8 22 0 32"/></g><g class="ph"><rect x="40" y="10" width="40" height="76" rx="8" fill="#11152b" stroke="#a3a8c3" stroke-width="2"/><rect x="44" y="18" width="32" height="60" rx="4" fill="#f4f5fb"/><rect x="48" y="24" width="24" height="10" rx="3" fill="#8b5cf6"/><rect x="48" y="38" width="24" height="7" rx="2" fill="#e3e5ef"/><rect x="48" y="48" width="24" height="7" rx="2" fill="#e3e5ef"/><rect x="48" y="64" width="24" height="9" rx="3" fill="#c6ff3d"/></g><path d="M34 72c-4 8-4 22 4 34h46c4-10 6-20 2-30l-4-10c-2-4-8-3-8 2v6H44l-4-6c-2-3-5-1-6 4z" fill="#e9b48f"/><ellipse cx="76" cy="64" rx="6" ry="9" fill="#e9b48f" transform="rotate(-30 76 64)"/></svg></div><b>Você testa no seu celular</b><small>Versões de teste</small></li>
+            <li><div class="jr-art a6"><svg viewBox="0 0 120 120" aria-hidden="true"><g class="rk"><path class="fl" d="M52 84q8 26 16 0z" fill="#fbbf24"/><path class="fl" d="M55 84q5 15 10 0z" fill="#fb923c"/><path d="M60 8c14 12 18 34 14 76H46C42 42 46 20 60 8z" fill="#f4f5fb"/><circle cx="60" cy="40" r="8" fill="#8b5cf6" stroke="#3b1d8f" stroke-width="3"/><path d="M46 62 34 80h12zM74 62l12 18H74z" fill="#8b5cf6"/></g><g class="st"><rect x="2" y="92" width="50" height="22" rx="6" fill="#0a0f24" stroke="#a3a8c3" stroke-width="1.5"/><path d="M9 97v12l10-6z" fill="#34d399"/><text x="22" y="107" font-size="8" font-weight="700" fill="#f4f5fb" font-family="Inter,sans-serif">Play</text><rect x="68" y="92" width="50" height="22" rx="6" fill="#0a0f24" stroke="#a3a8c3" stroke-width="1.5"/><text x="74" y="108" font-size="12" font-weight="800" fill="#818cf8" font-family="Inter,sans-serif">A</text><text x="85" y="107" font-size="8" font-weight="700" fill="#f4f5fb" font-family="Inter,sans-serif">Store</text></g></svg></div><b>Publicado nas lojas</b><small>Play Store e App Store</small></li>
+            <li><div class="jr-art a7"><svg viewBox="0 0 120 120" aria-hidden="true"><g class="cp c1"><rect x="6" y="40" width="30" height="56" rx="6" fill="#11152b" stroke="#a3a8c3" stroke-width="1.5"/><rect class="lt" x="9" y="46" width="24" height="44" rx="3"/><text class="hz" x="13" y="34" font-size="14" fill="#f472b6">♥</text></g><g class="cp c2"><rect x="44" y="26" width="32" height="62" rx="6" fill="#11152b" stroke="#a3a8c3" stroke-width="1.5"/><rect class="lt" x="47" y="32" width="26" height="50" rx="3"/><text class="hz" x="52" y="20" font-size="14" fill="#c6ff3d">🛒</text></g><g class="cp c3"><rect x="84" y="40" width="30" height="56" rx="6" fill="#11152b" stroke="#a3a8c3" stroke-width="1.5"/><rect class="lt" x="87" y="46" width="24" height="44" rx="3"/><text class="hz" x="92" y="34" font-size="14" fill="#f472b6">♥</text></g></svg><span class="jr-count"><b class="jr-cnt">128</b> pedidos</span></div><b>Seus clientes usando</b><small>90 dias de garantia</small></li>
+          </ol>
+        </div>
+      </section>
+
       <!-- 2 COUNTERS -->
       <section style="padding-top:20px;padding-bottom:40px">
         <div class="wrap stats">
@@ -104,9 +181,9 @@
       </section>
 
       <!-- 3 TABS -->
-      <section id="negocios">
+      <section id="negocios" class="biz-sec">
         <div class="wrap">
-          <div class="head rv"><span class="eyebrow">Para cada tipo de negócio</span><h2>Escolha seu negócio.</h2><p class="sub">Veja como ficaria o app do seu ramo.</p></div>
+          <div class="head rv"><span class="eyebrow">Para cada tipo de negócio</span><h2>Escolha seu negócio.</h2></div>
           <div class="tabs rv" role="tablist" aria-label="Tipos de negócio">
             <button class="tab" role="tab" aria-selected="true" aria-controls="biz-panel" data-tab="0">🛒 Mercados</button>
             <button class="tab" role="tab" aria-selected="false" aria-controls="biz-panel" data-tab="1">🌱 Agro</button>
@@ -294,20 +371,6 @@
             <button class="flip rv" type="button" aria-pressed="false"><span class="flip-in"><span class="face glass"><strong>"Já vendo no iFood."</strong><small><svg><use href="#i-flip"/></svg>Toque para virar</small></span><span class="face glass back"><strong>No plano básico vão 12% de comissão + 3,2% por pedido pago online. Use o iFood para atrair e seu app para quem já é cliente.</strong></span></span></button>
             <button class="flip rv" type="button" aria-pressed="false"><span class="flip-in"><span class="face glass"><strong>"Existe sistema pronto."</strong><small><svg><use href="#i-flip"/></svg>Toque para virar</small></span><span class="face glass back"><strong>Às vezes existe, e eu te digo quando for o caso.</strong></span></span></button>
           </div>
-        </div>
-      </section>
-
-      <!-- 8 TIMELINE -->
-      <section id="como">
-        <div class="wrap">
-          <div class="head rv"><span class="eyebrow">Como funciona</span><h2>Da conversa à loja em 5 passos.</h2></div>
-          <div class="tl" id="tl"><span class="fill" aria-hidden="true"></span><ol>
-            <li class="glass rv" data-n="01"><h3>Conversa de 30 min</h3><span>Grátis</span></li>
-            <li class="glass rv" data-n="02"><h3>Proposta por escrito</h3><span>Em até 2 dias úteis</span></li>
-            <li class="glass rv" data-n="03"><h3>Protótipo das telas</h3><span>Você vê o app antes de programar</span></li>
-            <li class="glass rv" data-n="04"><h3>Versões de teste no seu celular</h3><span>Você acompanha cada etapa</span></li>
-            <li class="glass rv" data-n="05"><h3>Publicação nas lojas</h3><span>+ 90 dias de garantia</span></li>
-          </ol></div>
         </div>
       </section>
 
